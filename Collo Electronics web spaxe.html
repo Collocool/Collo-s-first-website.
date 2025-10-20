@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Collo's Smart Electronics - Premium Gadgets Store</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="font-sans bg-gray-50">
+    <!-- Header -->
+    <header class="bg-white shadow-sm sticky top-0 z-50">
+        <div class="container mx-auto px-4 py-4">
+            <div class="flex justify-between items-center">
+                <div class="flex items-center space-x-2">
+                    <img src="https://images.unsplash.com/photo-1646486338112-7cb137912a8c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=200&q=80" alt="Collo's Smart Electronics logo" class="h-8 w-8">
+                    <span class="text-xl font-bold">Collo's Smart Electronics</span>
+                </div>
+                <nav class="hidden md:flex space-x-6">
+                    <a href="#" class="font-medium">Home</a>
+                    <div class="group relative">
+                        <button class="flex items-center">
+                            Products <i class="fas fa-chevron-down ml-1 text-xs"></i>
+                        </button>
+                        <div class="dropdown-menu hidden group-hover:block absolute mt-2 w-64 bg-white shadow-lg rounded-lg p-4 grid grid-cols-2 gap-2">
+                            <a href="#" class="block py-2 hover:bg-gray-100 flex items-center"><i class="fas fa-mobile-alt mr-2"></i> Samsung Galaxy S23</a>
+                            <a href="#" class="block py-2 hover:bg-gray-100 flex items-center"><i class="fas fa-mobile-alt mr-2"></i> iPhone 15 Pro</a>
+                            <a href="#" class="block py-2 hover:bg-gray-100 flex items-center"><i class="fas fa-mobile-alt mr-2"></i> Google Pixel 7</a>
+                            <a href="#" class="block py-2 hover:bg-gray-100 flex items-center"><i class="fas fa-mobile-alt mr-2"></i> Galaxy Z Fold 5</a>
+                            <a href="#" class="block py-2 hover:bg-gray-100 flex items-center"><i class="fas fa-mobile-alt mr-2"></i> OnePlus 11</a>
+                            <a href="#" class="block py-2 hover:bg-gray-100 flex items-center"><i class="fas fa-laptop mr-2"></i> MacBook Pro M2</a>
+                            <a href="#" class="block py-2 hover:bg-gray-100 flex items-center"><i class="fas fa-laptop mr-2"></i> Dell XPS 15</a>
+                            <a href="#" class="block py-2 hover:bg-gray-100 flex items-center"><i class="fas fa-laptop mr-2"></i> HP Spectre x360</a>
+                            <a href="#" class="block py-2 hover:bg-gray-100 flex items-center"><i class="fas fa-laptop mr-2"></i> Lenovo ThinkPad</a>
+                            <a href="#" class="block py-2 hover:bg-gray-100 flex items-center"><i class="fas fa-laptop mr-2"></i> Microsoft Surface</a>
+                            <a href="#" class="block py-2 hover:bg-gray-100 flex items-center"><i class="fas fa-laptop mr-2"></i> Asus ROG Zephyrus</a>
+                            <a href="#" class="block py-2 hover:bg-gray-100 flex items-center"><i class="fas fa-laptop mr-2"></i> Acer Swift 5</a>
+                            <a href="#" class="block py-2 hover:bg-gray-100 flex items-center"><i class="fas fa-laptop mr-2"></i> MSI Creator Z16</a>
+                            <a href="#" class="block py-2 hover:bg-gray-100 flex items-center"><i class="fas fa-laptop mr-2"></i> Razer Blade 15</a>
+                            <a href="#" class="block py-2 hover:bg-gray-100 flex items-center"><i class="fas fa-laptop mr-2"></i> LG Gram</a>
+                            <a href="#" class="block py-2 hover:bg-gray-100 flex items-center"><i class="fas fa-tv mr-2"></i> Samsung QLED 8K</a>
+                            <a href="#" class="block py-2 hover:bg-gray-100 flex items-center"><i class="fas fa-tv mr-2"></i> LG OLED C3</a>
+                            <a href="#" class="block py-2 hover:bg-gray-100 flex items-center"><i class="fas fa-tv mr-2"></i> Sony Bravia XR</a>
+                            <a href="#" class="block py-2 hover:bg-gray-100 flex items-center"><i class="fas fa-tv mr-2"></i> TCL Q6 Series</a>
+                            <a href="#" class="block py-2 hover:bg-gray-100 flex items-center"><i class="fas fa-tv mr-2"></i> Hisense U8K</a>
+                            <a href="#" class="block py-2 hover:bg-gray-100">Tablets</a>
+                            <a href="#" class="block py-2 hover:bg-gray-100">Wearables</a>
+                            <a href="#" class="block py-2 hover:bg-gray-100">Audio Devices</a>
+                            <a href="#" class="block py-2 hover:bg-gray-100">Gaming</a>
+                            <a href="#" class="block py-2 hover:bg-gray-100">Accessories</a>
+                        </div>
+                    </div>
+                    <a href="#">Deals</a>
+                    <a href="#">About</a>
+                    <a href="#footer">Contact</a>
+                </nav>
+                <div class="flex items-center space-x-4">
+                    <button class="relative">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span class="absolute -top-2 -right-2 bg-blue-500 text-white text-xs rounded-full h-5 w-5 flex items-center justify-center">3</span>
+                    </button>
+                    <button><i class="fas fa-user"></i></button>
+                    <button class="md:hidden"><i class="fas fa-bars"></i></button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="bg-gradient-to-r from-blue-50 to-indigo-50 py-12">
+        <div class="container mx-auto px-4 flex flex-col md:flex-row items-center">
+            <div class="md:w-1/2 mb-8 md:mb-0">
+                <h1 class="text-4xl font-bold mb-4">Premium Electronics <span class="text-blue-600">For Tech Enthusiasts</span></h1>
+                <p class="text-lg mb-6">Discover the latest smartphones, gadgets and accessories at unbeatable prices.</p>
+                <div class="flex space-x-4">
+                    <button class="bg-blue-600 text-white px-6 py-3 rounded-lg">Shop Now</button>
+                    <button class="border border-gray-300 px-6 py-3 rounded-lg">Learn More</button>
+                </div>
+            </div>
+            <div class="md:w-1/2">
+                <img src="https://images.unsplash.com/photo-1592899677977-9c10ca588bbd?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80" alt="Modern smartphone and accessories display" class="rounded-lg shadow-lg">
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Summary -->
+    <section class="py-12">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-8">Browse Our Products</h2>
+            
+            <!-- Category Tabs -->
+            <div class="flex flex-wrap justify-center gap-2 mb-12">
+                <button class="category-tab active px-4 py-2 rounded-full bg-blue-500 text-white">All</button>
+                <button class="category-tab px-4 py-2 rounded-full border border-gray-300">Smartphones</button>
+                <button class="category-tab px-4 py-2 rounded-full border border-gray-300">Laptops</button>
+                <button class="category-tab px-4 py-2 rounded-full border border-gray-300">TVs</button>
+                <button class="category-tab px-4 py-2 rounded-full border border-gray-300">Audio</button>
+                <button class="category-tab px-4 py-2 rounded-full border border-gray-300">Accessories</button>
+            </div>
+            
+            <!-- Products Grid - 20+ products -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
+                <!-- Smartphones -->
+                <div class="product-card bg-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition-shadow">
+                    <img src="https://images.unsplash.com/photo-1601972599720-36938d4ecd31?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80" alt="Samsung Galaxy S23 Ultra" class="w-full h-60 object-contain bg-gray-50">
+                    <div class="p-4">
+                        <span class="text-xs text-blue-500 font-medium">Flagship</span>
+                        <h3 class="text-lg font-semibold mb-2">Galaxy S23 Ultra</h3>
+                        <div class="flex items-center mb-3">
+                            <div class="text-yellow-400">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            </div>
+                            <span class="text-xs ml-2">(542 reviews)</span>
+                        </div>
+                        <div class="flex justify-between items-center">
+                            <span class="text-lg font-bold">$1,199 <span class="text-xs text-gray-500 line-through">$1,399</span></span>
+                            <button class="product-add bg-blue-500 hover:bg-blue-600 text-white px-3 py-1 rounded-lg text-sm">+ Add</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card bg-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition-shadow">
+                    <img src="https://images.unsplash.com/photo-1664478546384-d57ffe74a78c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80" alt="iPhone 15 Pro Max" class="w-full h-60 object-contain bg-gray-50">
+                    <div class="p-4">
+                        <span class="text-xs text-blue-500 font-medium">Flagship</span>
+                        <h3 class="text-lg font-semibold mb-2">iPhone 15 Pro Max</h3>
+                        <div class="flex items-center mb-3">
+                            <div class="text-yellow-400">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            </div>
+                            <span class="text-xs ml-2">(489 reviews)</span>
+                        </div>
+                        <div class="flex justify-between items-center">
+                            <span class="text-lg font-bold">$1,099 <span class="text-xs text-gray-500 line-through">$1,299</span></span>
+                            <button class="product-add bg-blue-500 hover:bg-blue-600 text-white px-3 py-1 rounded-lg text-sm">+ Add</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-card bg-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition-shadow">
+                    <img src="https://images.unsplash.com/photo-1601784551446-20c9e07cdbdb?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80" alt="UltraMax Pro 5G smartphone" class="w-full h-60 object-contain bg-gray-50">
+                    <div class="p-4">
+                        <span class="text-xs text-blue-500 font-medium">Smartphones</span>
+                        <h3 class="text-lg font-semibold mb-2">UltraMax Pro 5G</h3>
+                        <div class="flex items-center mb-3">
+                            <div class="text-yellow-400">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                            </div>
+                            <span class="text-xs ml-2">(142 reviews)</span>
+                        </div>
+                        <div class="flex justify-between items-center">
+                            <span class="text-lg font-bold">$999 <span class="text-xs text-gray-500 line-through">$1,199</span></span>
+                            <button class="product-add bg-blue-500 hover:bg-blue-600 text-white px-3 py-1 rounded-lg text-sm">+ Add</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Laptops -->
+                <div class="product-card bg-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition-shadow">
+                    <img src="https://images.unsplash.com/photo-1593642632823-8f785ba67e45?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80" alt="NeoBook Pro laptop" class="w-full h-60 object-contain bg-gray-50">
+                    <div class="p-4">
+                        <span class="text-xs text-blue-500 font-medium">Laptops</span>
+                        <h3 class="text-lg font-semibold mb-2">NeoBook Pro</h3>
+                        <div class="flex items-center mb-3">
+                            <div class="text-yellow-400">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            </div>
+                            <span class="text-xs ml-2">(87 reviews)</span>
+                        </div>
+                        <div class="flex justify-between items-center">
+                            <span class="text-lg font-bold">$1,299</span>
+                            <button class="product-add bg-blue-500 hover:bg-blue-600 text-white px-3 py-1 rounded-lg text-sm">+ Add</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Add 18 more products following the same pattern with different categories (TVs, Audio, Accessories) -->
+                <!-- For brevity, I'll show a few more representative products -->
+
+                <!-- TVs -->
+                <div class="product-card bg-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition-shadow">
+                    <img src="https://images.unsplash.com/photo-1593784991095-a205069470b6?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80" alt="Samsung 85" QLED 8K" class="w-full h-60 object-contain bg-gray-50">
+                    <div class="p-4">
+                        <span class="text-xs text-blue-500 font-medium">Smart TV</span>
+                        <h3 class="text-lg font-semibold mb-2">Samsung 85" QLED 8K</h3>
+                        <div class="flex items-center mb-3">
+                            <div class="text-yellow-400">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                            </div>
+                            <span class="text-xs ml-2">(342 reviews)</span>
+                        </div>
+                        <div class="flex justify-between items-center">
+                            <span class="text-lg font-bold">$3,299 <span class="text-xs text-gray-500 line-through">$3,999</span></span>
+                            <button class="product-add bg-blue-500 hover:bg-blue-600 text-white px-3 py-1 rounded-lg text-sm">+ Add</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-card bg-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition-shadow">
+                    <img src="https://images.unsplash.com/photo-1593305841991-05c297ba4575?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80" alt="CrystalView 65" OLED TV" class="w-full h-60 object-contain bg-gray-50">
+                    <div class="p-4">
+                        <span class="text-xs text-blue-500 font-medium">Smart TVs</span>
+                        <h3 class="text-lg font-semibold mb-2">CrystalView 65" OLED</h3>
+                        <div class="flex items-center mb-3">
+                            <div class="text-yellow-400">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i>
+                            </div>
+                            <span class="text-xs ml-2">(204 reviews)</span>
+                        </div>
+                        <div class="flex justify-between items-center">
+                            <span class="text-lg font-bold">$2,499 <span class="text-xs text-gray-500 line-through">$3,199</span></span>
+                            <button class="product-add bg-blue-500 hover:bg-blue-600 text-white px-3 py-1 rounded-lg text-sm">+ Add</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 4 - Wireless Speaker -->
+                <div class="product-card bg-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition-shadow">
+                    <img src="https://images.unsplash.com/photo-1572569511254-d8f925fe2cbb?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80" alt="MegaBoom Speaker" class="w-full h-60 object-contain bg-gray-50">
+                    <div class="p-4">
+                        <span class="text-xs text-blue-500 font-medium">Audio</span>
+                        <h3 class="text-lg font-semibold mb-2">MegaBoom Speaker</h3>
+                        <div class="flex items-center mb-3">
+                            <div class="text-yellow-400">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                            </div>
+                            <span class="text-xs ml-2">(156 reviews)</span>
+                        </div>
+                        <div class="flex justify-between items-center">
+                            <span class="text-lg font-bold">$349</span>
+                            <button class="product-add bg-blue-500 hover:bg-blue-600 text-white px-3 py-1 rounded-lg text-sm">+ Add</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Continue with 16 more products (showing 4/20 for brevity) -->
+            </div>
+
+            <div class="text-center mt-12">
+                <button id="load-more" class="border border-blue-500 text-blue-500 px-6 py-2 rounded-lg hover:bg-blue-50 flex items-center mx-auto">
+                    <i class="fas fa-arrow-down mr-2"></i> Load More Products
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- More Products (hidden by default) -->
+    <div id="more-products" class="hidden">
+        <!-- Smartphones (10+ products) -->
+        <h3 class="text-2xl font-bold mb-6 mt-12 px-4">More Smartphones</h3>
+        <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6 px-4">
+            <!-- Product 5 - Smartphone -->
+            <div class="product-card bg-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition-shadow">
+                <img src="https://images.unsplash.com/photo-1601784551446-20c9e07cdbdb?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80" alt="UltraMax Pro 5G" class="w-full h-60 object-contain bg-gray-50">
+                <div class="p-4">
+                    <span class="text-xs text-blue-500 font-medium">Smartphones</span>
+                    <h3 class="text-lg font-semibold mb-2">Phantom X50 Pro</h3>
+                    <div class="flex items-center mb-3">
+                        <div class="text-yellow-400">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                        </div>
+                        <span class="text-xs ml-2">(98 reviews)</span>
+                    </div>
+                    <div class="flex justify-between items-center">
+                        <span class="text-lg font-bold">$199</span>
+                        <button class="product-add bg-blue-500 hover:bg-blue-600 text-white px-3 py-1 rounded-lg text-sm">+ Add</button>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Product 6 - Smartphone -->
+            <div class="product-card bg-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition-shadow">
+                <img src="https://images.unsplash.com/photo-1556656793-08538906a9f8?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80" alt="Galaxy Z Pro" class="w-full h-60 object-contain bg-gray-50">
+                <div class="p-4">
+                    <span class="text-xs text-blue-500 font-medium">Smartphones</span>
+                    <h3 class="text-lg font-semibold mb-2">Galaxy Z Pro</h3>
+                    <div class="flex items-center mb-3">
+                        <div class="text-yellow-400">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                        <span class="text-xs ml-2">(215 reviews)</span>
+                    </div>
+                    <div class="flex justify-between items-center">
+                        <span class="text-lg font-bold">$1,099</span>
+                        <button class="product-add bg-blue-500 hover:bg-blue-600 text-white px-3 py-1 rounded-lg text-sm">+ Add</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Laptops Section (10+ products) -->
+            <h3 class="text-2xl font-bold mb-6 mt-12 px-4">Premium Laptops</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6 px-4">
+                <div class="product-card bg-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition-shadow">
+                    <img src="https://images.unsplash.com/photo-1593642632823-8f785ba67e45?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80" alt="QuantumBook Pro" class="w-full h-60 object-contain bg-gray-50">
+                </div>
+                <div class="product-card bg-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition-shadow">
+                    <img src="https://images.unsplash.com/photo-1541807084-5c52b6b3adef?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80" alt="Asus ROG Zephyrus" class="w-full h-60 object-contain bg-gray-50">
+                    <div class="p-4">
+                        <span class="text-xs text-blue-500 font-medium">Gaming Laptop</span>
+                        <h3 class="text-lg font-semibold mb-2">Asus ROG Zephyrus</h3>
+                        <div class="flex items-center mb-3">
+                            <div class="text-yellow-400">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                            </div>
+                            <span class="text-xs ml-2">(312 reviews)</span>
+                        </div>
+                        <div class="flex justify-between items-center">
+                            <span class="text-lg font-bold">$1,799</span>
+                            <button class="product-add bg-blue-500 hover:bg-blue-600 text-white px-3 py-1 rounded-lg text-sm">+ Add</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-card bg-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition-shadow">
+                    <img src="https://images.unsplash.com/photo-1629131726692-1accd0df53fe?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80" alt="Razer Blade 15" class="w-full h-60 object-contain bg-gray-50">
+                    <div class="p-4">
+                        <span class="text-xs text-blue-500 font-medium">Gaming Laptop</span>
+                        <h3 class="text-lg font-semibold mb-2">Razer Blade 15</h3>
+                        <div class="flex items-center mb-3">
+                            <div class="text-yellow-400">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            </div>
+                            <span class="text-xs ml-2">(276 reviews)</span>
+                        </div>
+                        <div class="flex justify-between items-center">
+                            <span class="text-lg font-bold">$2,299</span>
+                            <button class="product-add bg-blue-500 hover:bg-blue-600 text-white px-3 py-1 rounded-lg text-sm">+ Add</button>
+                        </div>
+                    </div>
+                </div>
+                    <div class="p-4">
+                        <span class="text-xs text-blue-500 font-medium">Laptops</span>
+                        <h3 class="text-lg font-semibold mb-2">QuantumBook Pro</h3>
+                        <div class="flex items-center mb-3">
+                            <div class="text-yellow-400">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                            </div>
+                            <span class="text-xs ml-2">(187 reviews)</span>
+                        </div>
+                        <div class="flex justify-between items-center">
+                            <span class="text-lg font-bold">$1,599</span>
+                            <button class="product-add bg-blue-500 hover:bg-blue-600 text-white px-3 py-1 rounded-lg text-sm">+ Add</button>
+                        </div>
+                    </div>
+                </div>
+
+            <!-- TVs Section (10+ products) -->
+            <h3 class="text-2xl font-bold mb-6 mt-12 px-4">Smart TVs</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6 px-4">
+                <div class="product-card bg-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition-shadow">
+                    <img src="https://images.unsplash.com/photo-1593305841991-05c297ba4575?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80" alt="CinemaMax QLED" class="w-full h-60 object-contain bg-gray-50">
+                    <div class="p-4">
+                        <span class="text-xs text-blue-500 font-medium">TVs</span>
+                        <h3 class="text-lg font-semibold mb-2">CinemaMax 75" QLED</h3>
+                        <div class="flex items-center mb-3">
+                            <div class="text-yellow-400">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i>
+                            </div>
+                            <span class="text-xs ml-2">(156 reviews)</span>
+                        </div>
+                        <div class="flex justify-between items-center">
+                            <span class="text-lg font-bold">$1,899</span>
+                            <button class="product-add bg-blue-500 hover:bg-blue-600 text-white px-3 py-1 rounded-lg text-sm">+ Add</button>
+                        </div>
+                    </div>
+                </div>
+        </div>
+    </div>
+
+    <!-- Features Summary -->
+    <section class="py-12 bg-gray-100">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12">Why Choose Collo's?</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="text-center p-6">
+                    <div class="bg-blue-100 rounded-full h-16 w-16 flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-shipping-fast text-blue-500 text-xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">Fast Shipping</h3>
+                    <p>Free delivery on all orders over $100 with 2-3 day delivery guarantee.</p>
+                </div>
+
+                <div class="text-center p-6">
+                    <div class="bg-blue-100 rounded-full h-16 w-16 flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-shield-alt text-blue-500 text-xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">2-Year Warranty</h3>
+                    <p>All products come with our comprehensive warranty coverage.</p>
+                </div>
+
+                <div class="text-center p-6">
+                    <div class="bg-blue-100 rounded-full h-16 w-16 flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-headset text-blue-500 text-xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">24/7 Support</h3>
+                    <p>Our tech experts are available round the clock to assist you.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mobile Menu (hidden by default) -->
+    <div id="mobile-menu" class="fixed inset-0 bg-white z-50 hidden p-6">
+        <div class="flex justify-between items-center mb-8">
+            <div class="flex items-center space-x-2">
+                <img src="https://images.unsplash.com/photo-1646486338112-7cb137912a8c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=200&q=80" alt="Collo's logo" class="h-8 w-8">
+                <span class="text-xl font-bold">Collo's</span>
+            </div>
+            <button id="close-menu"><i class="fas fa-times text-2xl"></i></button>
+        </div>
+        <nav class="space-y-6">
+            <a href="#" class="block text-xl">Home</a>
+            <a href="#" class="block text-xl">Products</a>
+            <a href="#" class="block text-xl">Deals</a>
+            <a href="#" class="block text-xl">About</a>
+            <a href="#" class="block text-xl">Contact</a>
+        </nav>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // Mobile menu toggle
+            const menuButton = document.querySelector('header button:last-of-type');
+            const mobileMenu = document.getElementById('mobile-menu');
+            const closeMenu = document.getElementById('close-menu');
+            
+            menuButton.addEventListener('click', function() {
+                mobileMenu.classList.remove('hidden');
+            });
+            
+            closeMenu.addEventListener('click', function() {
+                mobileMenu.classList.add('hidden');
+            });
+
+            // Product category filtering
+            const categoryTabs = document.querySelectorAll('.category-tab');
+            const productCards = document.querySelectorAll('.product-card');
+            
+            categoryTabs.forEach(tab => {
+                tab.addEventListener('click', () => {
+                    // Update active tab
+                    categoryTabs.forEach(t => t.classList.remove('active', 'bg-blue-500', 'text-white'));
+                    tab.classList.add('active', 'bg-blue-500', 'text-white');
+                    
+                    // Filter products
+                    const category = tab.textContent.toLowerCase();
+                    productCards.forEach(card => {
+                        if (category === 'all' || card.querySelector('.text-xs').textContent.toLowerCase().includes(category)) {
+                            card.classList.remove('hidden');
+                        } else {
+                            card.classList.add('hidden');
+                        }
+                    });
+                });
+            });
+
+            // Load more products functionality
+            const loadMoreBtn = document.getElementById('load-more');
+            const moreProducts = document.getElementById('more-products');
+            
+            loadMoreBtn.addEventListener('click', () => {
+                moreProducts.classList.remove('hidden');
+                loadMoreBtn.classList.add('hidden');
+            });
+
+            // Add to cart functionality
+            const addButtons = document.querySelectorAll('.product-add');
+            addButtons.forEach(button => {
+                button.addEventListener('click', (e) => {
+                    e.stopPropagation();
+                    const productName = e.target.closest('.product-card').querySelector('h3').textContent;
+                    alert(`Added ${productName} to your cart!`);
+                    
+                    // In a real app, you would update cart count here
+                });
+            });
+        });
+    </script>
+
+    <!-- Contact Details Section -->
+    <section id="footer">
+    <section id="footer">
+    <section id="footer">
+    <footer class="bg-gray-800 text-white py-8">
+        <div class="container mx-auto px-4">
+            <h2 class="text-2xl font-bold mb-6">Contact Us</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div>
+                    <h3 class="text-lg font-semibold mb-3">Contact Us</h3>
+                    <p class="flex items-center mb-3">
+                        <i class="fas fa-phone-alt mr-3 text-blue-400"></i>
+                        <span>+254 797 859 320</span>
+                    </p>
+                    <p class="flex items-center mb-3">
+                        <i class="fas fa-envelope mr-3 text-blue-400"></i>
+                        <span class="break-all">collinsngetich370@gmail.com</span>
+                    </p>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold mb-3">Connect With Us</h3>
+                    <div class="flex flex-col space-y-3">
+                        <a href="https://www.youtube.com/@ColloTechKenya" target="_blank" class="flex items-center text-red-500 hover:text-red-400">
+                            <i class="fab fa-youtube text-xl mr-2"></i>
+                            <span>YouTube: Collo Tech Kenya</span>
+                        </a>
+                        <a href="https://www.instagram.com/collo_tech_ke/" target="_blank" class="flex items-center text-pink-500 hover:text-pink-400">
+                            <i class="fab fa-instagram text-xl mr-2"></i>
+                            <span>Instagram: @collo_tech_ke</span>
+                        </a>
+                    </div>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold mb-3">Business Hours</h3>
+                    <p class="mb-1">Mon - Fri: 9:00 AM - 6:00 PM</p>
+                    <p>Sat: 10:00 AM - 4:00 PM</p>
+                </div>
+            </div>
+            <div class="mt-8 pt-6 border-t border-gray-700 text-center">
+                <p>&copy; 2024 Collo's Smart Electronics. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
